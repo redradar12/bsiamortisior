@@ -39,7 +39,7 @@ var SCANNER_PATHS = [
 ];
 
 // Hotlink korumasının geçerli sayacağı alan adları
-var ALLOWED_HOSTS = ['bsiamortisor.com', 'vercel.app'];
+var ALLOWED_HOSTS = ['bsiamortisor.com', 'bsiamortisor.com.tr', 'vercel.app'];
 
 export default function middleware(request) {
   try {

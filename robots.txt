@@ -1,6 +1,9 @@
 # BSİ Amortisör — robots.txt
 User-agent: *
 Allow: /
+Disallow: /404
 Disallow: /404.html
+Disallow: /tesekkurler
+Disallow: /bsi-amortisor-demo.html
 
-Sitemap: https://www.bsiamortisor.com/sitemap.xml
+Sitemap: https://www.bsiamortisor.com.tr/sitemap.xml
